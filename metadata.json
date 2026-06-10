@@ -1,0 +1,6 @@
+{
+  "name": "AI GPU Resource Allocation Simulator",
+  "description": "An interactive educational dashboard demonstrating resource allocation, safe state detection, and deadlock avoidance in AI clusters using the Banker's Algorithm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
